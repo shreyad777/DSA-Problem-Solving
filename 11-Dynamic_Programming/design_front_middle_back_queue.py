@@ -20,7 +20,6 @@ class FrontMiddleBackQueue:
         self.right.append(val)
         self.balance()
     def popFront(self):
-
         if not self.left and not self.right:
             return -1
 
