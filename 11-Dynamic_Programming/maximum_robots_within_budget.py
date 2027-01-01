@@ -17,8 +17,6 @@ class Solution:
                 left += 1
             result = max(result, right - left + 1)
         return result
-
-
 chargeTimes = list(map(int, input("Enter charge times: ").split()))
 runningCosts = list(map(int, input("Enter running costs: ").split()))
 budget = int(input("Enter budget: "))
