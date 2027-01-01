@@ -1,7 +1,6 @@
 from collections import deque
 class Solution:
     def maximumRobots(self, chargeTimes, runningCosts, budget):
-
         queue = deque()
         left = 0
         total = 0
