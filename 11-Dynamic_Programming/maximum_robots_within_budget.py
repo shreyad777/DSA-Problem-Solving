@@ -11,7 +11,6 @@ class Solution:
                 queue.pop()
             queue.append(right)
             while queue and chargeTimes[queue[0]] + (right - left + 1) * total > budget:
-
                 if queue[0] == left:
                     queue.popleft()
 
