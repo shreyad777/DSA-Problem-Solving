@@ -10,8 +10,6 @@ class Solution:
             while queue and chargeTimes[queue[-1]] <= chargeTimes[right]:
                 queue.pop()
             queue.append(right)
-
-            # Shrink window if budget is exceeded
             while queue and chargeTimes[queue[0]] + (right - left + 1) * total > budget:
 
                 if queue[0] == left:
