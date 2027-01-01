@@ -12,7 +12,6 @@ class FrontMiddleBackQueue:
         self.left.appendleft(val)
         self.balance()
     def pushMiddle(self, val):
-
         if len(self.left) > len(self.right):
             self.right.appendleft(self.left.pop())
 
