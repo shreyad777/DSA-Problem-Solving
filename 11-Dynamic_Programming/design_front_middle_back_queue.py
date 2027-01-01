@@ -1,10 +1,8 @@
 from collections import deque
 class FrontMiddleBackQueue:
-
     def __init__(self):
         self.left = deque()
         self.right = deque()
-
     def balance(self):
 
         if len(self.left) > len(self.right) + 1:
