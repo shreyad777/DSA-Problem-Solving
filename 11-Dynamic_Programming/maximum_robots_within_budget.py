@@ -15,7 +15,6 @@ class Solution:
                     queue.popleft()
                 total -= runningCosts[left]
                 left += 1
-
             result = max(result, right - left + 1)
 
         return result
