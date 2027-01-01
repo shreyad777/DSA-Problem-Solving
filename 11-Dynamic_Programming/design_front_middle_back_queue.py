@@ -4,10 +4,8 @@ class FrontMiddleBackQueue:
         self.left = deque()
         self.right = deque()
     def balance(self):
-
         if len(self.left) > len(self.right) + 1:
             self.right.appendleft(self.left.pop())
-
         elif len(self.left) < len(self.right):
             self.left.append(self.right.popleft())
 
