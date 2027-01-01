@@ -13,7 +13,6 @@ class Solution:
             while queue and chargeTimes[queue[0]] + (right - left + 1) * total > budget:
                 if queue[0] == left:
                     queue.popleft()
-
                 total -= runningCosts[left]
                 left += 1
 
