@@ -5,7 +5,6 @@ class Solution:
         left = 0
         total = 0
         result = 0
-
         for right in range(len(chargeTimes)):
 
             total += runningCosts[right]
