@@ -26,7 +26,6 @@ class FrontMiddleBackQueue:
             result = self.left.popleft()
         else:
             result = self.right.popleft()
-
         self.balance()
         return result
 
