@@ -6,10 +6,7 @@ class Solution:
         total = 0
         result = 0
         for right in range(len(chargeTimes)):
-
             total += runningCosts[right]
-
-            # Maintain decreasing charge times
             while queue and chargeTimes[queue[-1]] <= chargeTimes[right]:
                 queue.pop()
 
