@@ -1,6 +1,4 @@
 from collections import deque
-
-
 class Solution:
 
     def maximumRobots(self, chargeTimes, runningCosts, budget):
