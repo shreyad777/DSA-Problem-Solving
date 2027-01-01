@@ -16,7 +16,6 @@ class FrontMiddleBackQueue:
             self.right.appendleft(self.left.pop())
         self.left.append(val)
         self.balance()
-
     def pushBack(self, val):
         self.right.append(val)
         self.balance()
