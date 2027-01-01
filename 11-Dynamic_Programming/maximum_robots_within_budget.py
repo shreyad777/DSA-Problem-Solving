@@ -16,7 +16,6 @@ class Solution:
                 total -= runningCosts[left]
                 left += 1
             result = max(result, right - left + 1)
-
         return result
 
 
