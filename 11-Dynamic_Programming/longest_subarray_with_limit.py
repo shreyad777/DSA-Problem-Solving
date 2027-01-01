@@ -14,7 +14,8 @@ class Solution:
             min_queue.append(right)
             while nums[max_queue[0]] - nums[min_queue[0]] > limit:
                 if max_queue[0] == left:
-                    max_queue.popleft()                if min_queue[0] == left:
+                    max_queue.popleft()                
+                if min_queue[0] == left:
                     min_queue.popleft()
                 left += 1
             result = max(result, right - left + 1)
