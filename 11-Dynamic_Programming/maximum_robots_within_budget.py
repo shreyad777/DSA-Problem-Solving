@@ -25,5 +25,4 @@ if len(chargeTimes) != len(runningCosts):
     print("Both arrays must have equal length.")
 else:
     print("Maximum Robots:", solution.maximumRobots(
-        chargeTimes, runningCosts, budget
-    ))
+        chargeTimes, runningCosts, budget))
