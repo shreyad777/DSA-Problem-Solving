@@ -20,9 +20,7 @@ class Solution:
 chargeTimes = list(map(int, input("Enter charge times: ").split()))
 runningCosts = list(map(int, input("Enter running costs: ").split()))
 budget = int(input("Enter budget: "))
-
 solution = Solution()
-
 if len(chargeTimes) != len(runningCosts):
     print("Both arrays must have equal length.")
 else:
