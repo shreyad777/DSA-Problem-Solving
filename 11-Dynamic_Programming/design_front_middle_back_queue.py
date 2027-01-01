@@ -28,38 +28,26 @@ class FrontMiddleBackQueue:
             result = self.right.popleft()
         self.balance()
         return result
-
     def popMiddle(self):
-
         if not self.left and not self.right:
             return -1
-
         if len(self.left) == len(self.right):
             result = self.left.pop()
         else:
             result = self.left.pop()
-
         self.balance()
         return result
-
     def popBack(self):
-
         if not self.left and not self.right:
             return -1
-
         if self.right:
             result = self.right.pop()
         else:
             result = self.left.pop()
-
         self.balance()
         return result
-
-
 q = FrontMiddleBackQueue()
-
 while True:
-
     print("\n1. Push Front")
     print("2. Push Middle")
     print("3. Push Back")
