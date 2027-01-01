@@ -22,7 +22,6 @@ class FrontMiddleBackQueue:
     def popFront(self):
         if not self.left and not self.right:
             return -1
-
         if self.left:
             result = self.left.popleft()
         else:
