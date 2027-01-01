@@ -8,7 +8,6 @@ class FrontMiddleBackQueue:
             self.right.appendleft(self.left.pop())
         elif len(self.left) < len(self.right):
             self.left.append(self.right.popleft())
-
     def pushFront(self, val):
         self.left.appendleft(val)
         self.balance()
