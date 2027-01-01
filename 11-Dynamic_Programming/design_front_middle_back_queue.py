@@ -69,32 +69,23 @@ while True:
     print("7. Exit")
 
     choice = input("Enter choice: ")
-
     if choice == "1":
         val = int(input("Enter value: "))
         q.pushFront(val)
-
     elif choice == "2":
         val = int(input("Enter value: "))
         q.pushMiddle(val)
-
     elif choice == "3":
         val = int(input("Enter value: "))
         q.pushBack(val)
-
     elif choice == "4":
         print("Removed:", q.popFront())
-
     elif choice == "5":
         print("Removed:", q.popMiddle())
-
     elif choice == "6":
         print("Removed:", q.popBack())
-
     elif choice == "7":
         break
-
     else:
         print("Invalid choice.")
-
     print("Queue:", list(q.left) + list(q.right))
