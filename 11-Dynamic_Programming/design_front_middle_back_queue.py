@@ -67,7 +67,6 @@ while True:
     print("5. Pop Middle")
     print("6. Pop Back")
     print("7. Exit")
-
     choice = input("Enter choice: ")
     if choice == "1":
         val = int(input("Enter value: "))
